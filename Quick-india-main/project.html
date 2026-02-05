@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick India - Cab Booking</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+    <!-- Navigation Bar -->
+    <nav class="flex justify-between items-center bg-black px-6 py-4">
+        <div class="flex justify-between items-center bg-black w-full py-4 px-5">
+            <div class="flex items-center space-x-4">
+                <h1 class="text-white text-xl font-medium">Quick India</h1>
+                <button class="bg-orange-500 text-white font-bold px-4 py-2 rounded-lg hover:bg-orange-600 transition" 
+                        onclick="window.open('http://localhost/Project/project.html', '_blank')">Bus Booking</button>
+                 <button class="bg-orange-500 text-white font-bold px-4 py-2 rounded-lg hover:bg-orange-600 transition" 
+                        onclick="window.open('http://localhost/Project/cab.html', '_blank')">Cab Booking</button>
+            </div>
+            <div class="flex items-center space-x-4">
+                
+                <a href="http://localhost/Project/project.html" class="text-white hover:text-orange-400 transition">Home</a>
+                <a href="http://localhost/Project/sevi.html" class="text-white hover:text-orange-400 transition">Services</a>
+                <a href="http://localhost/Project/about.html" class="text-white hover:text-orange-400 transition">About US</a>
+                <a href="http://localhost/Project/contact.html" class="text-white hover:text-orange-400 transition">Contact</a>
+                <a href="http://localhost/Project/Account.html" class="text-white hover:text-orange-400 transition">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-gray-800 w-full py-16 px-4 text-center">
+        <h1 class="text-white text-4xl font-bold mb-4">Book Your Ride in Minutes</h1>
+        <p class="text-gray-300 text-lg max-w-2xl mx-auto">
+            Safe, reliable and affordable cab service across major Indian cities.<br>
+            Available 24/7 for your convenience.
+        </p>
+    </div>
+
+    <!-- Booking Form -->
+    <div class="container mx-auto px-4 py-12 -mt-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8 max-w-4xl mx-auto">
+            <h1 class="text-2xl font-bold text-center mb-8">Book Your Bus Now</h1>
+            <form class="grid grid-cols-1 md:grid-cols-2 gap-6" action="book now1.php" method="POST">
+                <div>
+                    <label for="from" class="block text-gray-700 font-medium mb-2">Pickup Location:</label>
+                    <input type="text" id="from" name="from" 
+                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" 
+                           placeholder="Enter pickup location" required>
+                </div>
+                <div>
+                    <label for="to" class="block text-gray-700 font-medium mb-2">Destination:</label>
+                    <input type="text" id="to" name="to" 
+                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" 
+                           placeholder="Enter destination" required>
+                </div>
+                <div>
+                    <label for="date" class="block text-gray-700 font-medium mb-2">Date:</label>
+                    <input type="date" id="date" name="date" 
+                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" 
+                           required>
+                </div>
+                <div>
+                    <label for="time" class="block text-gray-700 font-medium mb-2">Pickup Time:</label>
+                    <input type="time" id="time" name="time" 
+                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" 
+                           required>
+                </div>
+                <div>
+                    <label for="passengers" class="block text-gray-700 font-medium mb-2">No of Passengers:</label>
+                    <input type="number" id="passengers" name="passengers" 
+                           class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500" 
+                           min="1" required>
+                </div>
+                <div class="flex items-end">
+                    <button type="submit" 
+                            class="bg-black text-white font-bold px-6 py-3 rounded-lg hover:bg-gray-800 transition w-full">
+                        Book Now
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Ride Options -->
+    <div class="container mx-auto px-4 py-12">
+        <h1 class="text-3xl font-bold text-center mb-12">Choose Your Ride</h1>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <!-- Micro -->
+            <div class="bg-gray-700 rounded-2xl p-6 text-white hover:shadow-xl transition">
+                <h2 class="text-xl font-bold text-center mb-2">Micro</h2>
+                <p class="text-2xl text-center mb-1">₹199</p>
+                <p class="text-center text-gray-300 mb-6">Per Hour</p>
+                <ul class="space-y-2 mb-6">
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Comfortable seating</li>
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Air conditioning</li>
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Free Wi-Fi</li>
+                </ul>
+                <button class="bg-black text-white w-full py-2 rounded-lg hover:bg-gray-900 transition"
+                        onclick="window.open('http://localhost/Project/book%20now1.html', '_blank')">
+                    Book Now
+                </button>
+            </div>
+
+            <!-- Mini -->
+            <div class="bg-gray-700 rounded-2xl p-6 text-white hover:shadow-xl transition">
+                <h2 class="text-xl font-bold text-center mb-2">Mini</h2>
+                <p class="text-2xl text-center mb-1">₹299</p>
+                <p class="text-center text-gray-300 mb-6">Per Hour</p>
+                <ul class="space-y-2 mb-6">
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Comfortable seating</li>
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Air conditioning</li>
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Free Wi-Fi</li>
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Snacks and beverages</li>
+                </ul>
+                <button class="bg-black text-white w-full py-2 rounded-lg hover:bg-gray-900 transition"
+                        onclick="window.open('http://localhost/Project/book%20now1.html', '_blank')">
+                    Book Now
+                </button>
+            </div>
+
+            <!-- Prime Sedan -->
+            <div class="bg-gray-700 rounded-2xl p-6 text-white hover:shadow-xl transition">
+                <h2 class="text-xl font-bold text-center mb-2">Prime Sedan</h2>
+                <p class="text-2xl text-center mb-1">₹399</p>
+                <p class="text-center text-gray-300 mb-6">Per Hour</p>
+                <ul class="space-y-2 mb-6">
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Comfortable seating</li>
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Air conditioning</li>
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Free Wi-Fi</li>
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Snacks and beverages</li>
+                    <li class="flex items-center"><i class="fas fa-check mr-2 text-green-400"></i> Entertainment system</li>
+                </ul>
+                <button class="bg-black text-white w-full py-2 rounded-lg hover:bg-gray-900 transition"
+                        onclick="window.open('http://localhost/Project/book%20now1.html', '_blank')">
+                    Book Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Second Row of Ride Options -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mt-8">
+                  <!-- Prime SUV -->
+            <div class="bg-gray-600 rounded-2xl p-6 text-white">
+                <h2 class="text-xl font-bold text-center mt-2">Prime SUV</h2>
+                <p class="text-2xl text-center mt-1">₹349</p>
+                <p class="text-center mt-1">Per Hour</p>
+                <ul class="mt-4 space-y-2">
+                    <li>✔ Comfortable seating</li>
+                    <li>✔ Air conditioning</li>
+                    <li>✔ Free Wi-Fi</li>
+                    <li>✔ Paid Snacks and beverages</li>
+                    <li>✔ Entertainment system</li>
+                </ul>
+                <button class="bg-black text-white w-40 h-10 mt-2 mx-auto block px-4 py-1 rounded-lg hover:bg-gray-800 transition"
+                        onclick="window.open('http://localhost/Project/book%20now1.html', '_blank')">
+                    Book Now
+                </button>
+            </div>
+
+            <!-- Luxury Car -->
+            <div class="bg-gray-600 rounded-2xl p-6 text-white">
+                <h2 class="text-xl font-bold text-center mt-2">Luxury Car</h2>
+                <p class="text-2xl text-center mt-1">₹999</p>
+                <p class="text-center mt-1">Per Hour</p>
+                <ul class="mt-4 space-y-2">
+                    <li>✔ Everything in Prime SUV</li>
+                    <li>✔ Scheduled Pickup</li>
+                    <li>✔ Options in Cars</li>
+                    <li>✔ Free Snacks and beverages</li>
+                    <li>✔ Entertainment system</li>
+                </ul>
+                <button class="bg-black text-white w-40 h-10 mt-2 mx-auto block px-4 py-1 rounded-lg hover:bg-gray-800 transition"
+                        onclick="window.open('http://localhost/Project/book%20now1.html', '_blank')">
+                    Book Now
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- Popular Routes -->
+    <div class="container mx-auto px-4 py-12 bg-gray-100">
+        <h1 class="text-3xl font-bold text-center mb-12">Popular Routes</h1>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <!-- Route 1 -->
+            <div class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition">
+                <h2 class="text-xl font-bold text-center mb-4">Delhi Airport to City Center</h2>
+                <p class="text-gray-700 mb-2"><i class="fas fa-road mr-2 text-orange-500"></i> Distance: 20 km</p>
+                <p class="text-gray-700 mb-2"><i class="fas fa-clock mr-2 text-orange-500"></i> Duration: 30 min</p>
+                <p class="text-gray-800 font-bold"><i class="fas fa-rupee-sign mr-2 text-orange-500"></i> Fare: ₹300 - ₹500</p>
+            </div>
+
+            <!-- Route 2 -->
+            <div class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition">
+                <h2 class="text-xl font-bold text-center mb-4">Mumbai Airport to City Center</h2>
+                <p class="text-gray-700 mb-2"><i class="fas fa-road mr-2 text-orange-500"></i> Distance: 25 km</p>
+                <p class="text-gray-700 mb-2"><i class="fas fa-clock mr-2 text-orange-500"></i> Duration: 45 min</p>
+                <p class="text-gray-800 font-bold"><i class="fas fa-rupee-sign mr-2 text-orange-500"></i> Fare: ₹400 - ₹600</p>
+            </div>
+
+            <!-- Route 3 -->
+            <div class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition">
+                <h2 class="text-xl font-bold text-center mb-4">Bangalore Airport to City Center</h2>
+                <p class="text-gray-700 mb-2"><i class="fas fa-road mr-2 text-orange-500"></i> Distance: 35 km</p>
+                <p class="text-gray-700 mb-2"><i class="fas fa-clock mr-2 text-orange-500"></i> Duration: 50 min</p>
+                <p class="text-gray-800 font-bold"><i class="fas fa-rupee-sign mr-2 text-orange-500"></i> Fare: ₹500 - ₹800</p>
+            </div>
+
+            <!-- Route 4 -->
+            <div class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition mt-6">
+                <h2 class="text-xl font-bold text-center mb-4">Chennai Airport to City Center</h2>
+                <p class="text-gray-700 mb-2"><i class="fas fa-road mr-2 text-orange-500"></i> Distance: 30 km</p>
+                <p class="text-gray-700 mb-2"><i class="fas fa-clock mr-2 text-orange-500"></i> Duration: 40 min</p>
+                <p class="text-gray-800 font-bold"><i class="fas fa-rupee-sign mr-2 text-orange-500"></i> Fare: ₹450 - ₹700</p>
+            </div>
+
+            <!-- Route 5 -->
+            <div class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition mt-6">
+                <h2 class="text-xl font-bold text-center mb-4">Kolkata Airport to City Center</h2>
+                <p class="text-gray-700 mb-2"><i class="fas fa-road mr-2 text-orange-500"></i> Distance: 15 km</p>
+                <p class="text-gray-700 mb-2"><i class="fas fa-clock mr-2 text-orange-500"></i> Duration: 25 min</p>
+                <p class="text-gray-800 font-bold"><i class="fas fa-rupee-sign mr-2 text-orange-500"></i> Fare: ₹250 - ₹400</p>
+            </div>
+
+            <!-- Route 6 -->
+            <div class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition mt-6">
+                <h2 class="text-xl font-bold text-center mb-4">Hyderabad Airport to City Center</h2>
+                <p class="text-gray-700 mb-2"><i class="fas fa-road mr-2 text-orange-500"></i> Distance: 40 km</p>
+                <p class="text-gray-700 mb-2"><i class="fas fa-clock mr-2 text-orange-500"></i> Duration: 60 min</p>
+                <p class="text-gray-800 font-bold"><i class="fas fa-rupee-sign mr-2 text-orange-500"></i> Fare: ₹600 - ₹900</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Safety Features -->
+    <div class="container mx-auto px-4 py-12">
+        <h1 class="text-3xl font-bold text-center mb-12">Your Safety is Our Priority</h1>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Feature 1 -->
+            <div class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition">
+                <div class="text-center mb-4">
+                    <i class="fas fa-headset text-4xl text-orange-500"></i>
+                </div>
+                <h2 class="text-xl font-bold text-center mb-4">24/7 Customer Support</h2>
+                <p class="text-gray-700 text-center">
+                    Our customer support team is available 24/7 to assist you with any queries or concerns.
+                </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition">
+                <div class="text-center mb-4">
+                    <i class="fas fa-shield-alt text-4xl text-orange-500"></i>
+                </div>
+                <h2 class="text-xl font-bold text-center mb-4">Safety Measures</h2>
+                <p class="text-gray-700 text-center">
+                    We follow strict safety protocols to ensure a safe and secure ride for our passengers.
+                </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition">
+                <div class="text-center mb-4">
+                    <i class="fas fa-user-shield text-4xl text-orange-500"></i>
+                </div>
+                <h2 class="text-xl font-bold text-center mb-4">Driver Background Checks</h2>
+                <p class="text-gray-700 text-center">
+                    All our drivers undergo thorough background checks to ensure your safety.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-orange-500 font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="http://127.0.0.1:5501/src/project.html" class="hover:text-orange-400 transition">Home</a></li>
+                        <li><a href="http://127.0.0.1:5501/src/sevi.html" class="hover:text-orange-400 transition">Services</a></li>
+                        <li><a href="http://127.0.0.1:5501/src/about.html" class="hover:text-orange-400 transition">About US</a></li>
+                        <li><a href="http://127.0.0.1:5501/src/contact.html" class="hover:text-orange-400 transition">Contact</a></li>
+                        <li><a href="http://127.0.0.1:5501/src/Account.html" class="hover:text-orange-400 transition">Account</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cities We Serve -->
+                <div>
+                    <h3 class="text-orange-500 font-bold text-lg mb-4">Cities We Serve</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-orange-400 transition">Delhi</a></li>
+                        <li><a href="#" class="hover:text-orange-400 transition">Mumbai</a></li>
+                        <li><a href="#" class="hover:text-orange-400 transition">Bangalore</a></li>
+                        <li><a href="#" class="hover:text-orange-400 transition">Chennai</a></li>
+                        <li><a href="#" class="hover:text-orange-400 transition">Kolkata</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="text-orange-500 font-bold text-lg mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-orange-400 transition">FAQ</a></li>
+                        <li><a href="#" class="hover:text-orange-400 transition">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-orange-400 transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-orange-400 transition">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-orange-400 transition">Feedback</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Us -->
+                <div>
+                    <h3 class="text-orange-500 font-bold text-lg mb-4">Contact Us</h3>
+                    <ul class="space-y-2">
+                        <li><a href="mailto:info@quickindia.com" class="hover:text-orange-400 transition"><i class="fas fa-envelope mr-2"></i> info@quickindia.com</a></li>
+                        <li><a href="tel:+911234567890" class="hover:text-orange-400 transition"><i class="fas fa-phone mr-2"></i> +91 12345 67890</a></li>
+                        <li><a href="#" class="hover:text-orange-400 transition"><i class="fas fa-map-marker-alt mr-2"></i> 123 Main St, Delhi, India</a></li>
+                        <li class="flex space-x-4 mt-4">
+                            <a href="#" class="text-white hover:text-orange-400 transition"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="text-white hover:text-orange-400 transition"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="text-white hover:text-orange-400 transition"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-white hover:text-orange-400 transition"><i class="fab fa-linkedin-in"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-6 text-center">
+                <p>© 2023 Quick India. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
